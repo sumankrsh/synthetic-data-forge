@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Test
+        run: pytest -q
+      - name: The examples run end to end
+        run: |
+          data-forge generate examples/insurance/contract.yaml -o out --real examples/insurance/reference --report report.html
+          test -s report.html && test -s out/defects.csv
+          python examples/insurance/pipeline.py out caught.csv
+          data-forge score out --caught caught.csv
+          # The masked extract copies real rows, so the privacy check must exit 1.
+          if data-forge privacy examples/insurance/masked_extract --real examples/insurance/reference --contract examples/insurance/contract.yaml; then exit 1; fi

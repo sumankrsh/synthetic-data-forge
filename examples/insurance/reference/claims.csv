@@ -1,0 +1,251 @@
+claim_id,policy_id,reported_date,claim_type,claim_amount,handler
+9000001,POL-717905,2026-11-12,critical_illness,11702.57,Ffion Fothergill
+9000002,POL-172708,2026-11-26,terminal_illness,13726.51,
+9000003,POL-906285,2026-11-06,terminal_illness,3536.26,
+9000004,POL-196662,2026-11-10,income_loss,5035.83,Aled Grimshaw
+9000005,POL-025044,2026-11-08,income_loss,10654.98,Peran Aldous
+9000006,POL-818967,2026-11-12,critical_illness,46913.63,Ffion Dimmock
+9000007,POL-275723,2026-11-03,terminal_illness,91748.81,Briony Kitteridge
+9000008,POL-017534,2026-11-30,critical_illness,148638.14,
+9000009,POL-958145,2026-11-07,income_loss,15122.72,Delyth Kitteridge
+9000010,POL-857140,2026-11-01,critical_illness,38472.56,
+9000011,POL-853986,2026-11-15,critical_illness,28650.70,Rhona Cardew
+9000012,POL-104832,2026-11-06,death,7528.68,Euan Bracegirdle
+9000013,POL-803382,2026-11-14,death,161831.74,Aled Inglis
+9000014,POL-921011,2026-11-03,critical_illness,23928.65,Peran Bracegirdle
+9000015,POL-018909,2026-11-23,critical_illness,76537.43,
+9000016,POL-537154,2026-11-24,income_loss,158342.80,Lowri Inglis
+9000017,POL-169950,2026-11-26,income_loss,32526.52,Ffion Dimmock
+9000018,POL-260818,2026-11-01,critical_illness,38681.96,
+9000019,POL-252344,2026-11-03,critical_illness,62997.93,
+9000020,POL-790892,2026-11-27,death,66019.72,Cormac Dimmock
+9000021,POL-281377,2026-11-22,critical_illness,45851.75,
+9000022,POL-828566,2026-11-11,critical_illness,64848.79,Lowri Jobling
+9000023,POL-822486,2026-11-03,critical_illness,24307.50,Morven Jobling
+9000024,POL-984622,2026-11-09,death,74366.87,Aled Cardew
+9000025,POL-513642,2026-11-27,critical_illness,24653.83,Peran Inglis
+9000026,POL-832944,2026-11-17,death,12550.99,Isla Haverfield
+9000027,POL-867690,2026-11-06,terminal_illness,63542.97,Isla Etheridge
+9000028,POL-806722,2026-11-25,death,16738.05,Delyth Loxley
+9000029,POL-583826,2026-11-16,critical_illness,32690.54,Oisin Bracegirdle
+9000030,POL-424823,2026-11-27,critical_illness,9143.22,
+9000031,POL-260818,2026-11-23,death,25393.47,Isla Dimmock
+9000032,POL-758931,2026-11-26,critical_illness,33910.03,
+9000033,POL-764181,2026-11-29,income_loss,276291.39,Ffion Loxley
+9000034,POL-780390,2026-11-22,income_loss,8460.59,Rhona Inglis
+9000035,POL-433518,2026-11-07,income_loss,16683.32,Isla Loxley
+9000036,POL-471467,2026-11-17,critical_illness,30501.94,
+9000037,POL-974864,2026-11-01,income_loss,22097.06,Briony Bracegirdle
+9000038,POL-455115,2026-11-09,critical_illness,83791.76,
+9000039,POL-496361,2026-11-26,critical_illness,19254.14,Niamh Fothergill
+9000040,POL-803382,2026-11-15,critical_illness,39549.57,Lowri Kitteridge
+9000041,POL-763691,2026-11-04,death,25489.83,
+9000042,POL-779074,2026-11-18,income_loss,10818.83,Gethin Loxley
+9000043,POL-302620,2026-11-27,critical_illness,161000.00,Tegan Dimmock
+9000044,POL-108526,2026-11-08,death,71491.49,Oisin Jobling
+9000045,POL-010319,2026-11-05,death,42677.86,Delyth Haverfield
+9000046,POL-410161,2026-11-05,critical_illness,24401.25,Lowri Loxley
+9000047,POL-701986,2026-11-25,critical_illness,119718.62,Isla Etheridge
+9000048,POL-692753,2026-11-22,critical_illness,28002.38,Delyth Cardew
+9000049,POL-920094,2026-11-17,income_loss,49674.78,Lowri Kitteridge
+9000050,POL-088004,2026-11-04,critical_illness,15619.78,Morven Fothergill
+9000051,POL-172285,2026-11-05,critical_illness,5023.86,Isla Cardew
+9000052,POL-072174,2026-11-04,critical_illness,9908.84,
+9000053,POL-383817,2026-11-05,critical_illness,208335.45,Kenna Etheridge
+9000054,POL-458326,2026-11-16,death,36672.52,
+9000055,POL-860857,2026-11-01,critical_illness,60022.04,Delyth Inglis
+9000056,POL-079700,2026-11-30,death,10119.80,
+9000057,POL-361718,2026-11-28,income_loss,37169.86,Hollis Kitteridge
+9000058,POL-799481,2026-11-10,death,24479.80,Peran Aldous
+9000059,POL-482314,2026-11-12,terminal_illness,127040.92,
+9000060,POL-932716,2026-11-14,critical_illness,12819.52,
+9000061,POL-742692,2026-11-10,critical_illness,34242.52,
+9000062,POL-886355,2026-11-21,critical_illness,92883.08,Briony Fothergill
+9000063,POL-981656,2026-11-25,income_loss,42684.10,Struan Inglis
+9000064,POL-666485,2026-11-09,terminal_illness,110030.77,Oisin Aldous
+9000065,POL-219541,2026-11-17,critical_illness,38204.43,Tegan Loxley
+9000066,POL-211220,2026-11-02,critical_illness,17885.60,Oisin Aldous
+9000067,POL-252106,2026-11-01,income_loss,24201.29,Kenna Etheridge
+9000068,POL-343701,2026-11-07,critical_illness,19001.34,Hollis Loxley
+9000069,POL-411117,2026-11-12,critical_illness,12530.78,Jago Grimshaw
+9000070,POL-499633,2026-11-29,death,29917.81,Euan Haverfield
+9000071,POL-250218,2026-11-14,critical_illness,10023.93,Morven Inglis
+9000072,POL-420722,2026-11-06,income_loss,108795.20,
+9000073,POL-659929,2026-11-07,critical_illness,106892.63,Niamh Dimmock
+9000074,POL-736244,2026-11-11,critical_illness,14059.14,Aled Dimmock
+9000075,POL-683329,2026-11-29,critical_illness,24909.54,Aled Inglis
+9000076,POL-541094,2026-11-02,death,17640.97,Euan Jobling
+9000077,POL-533247,2026-11-21,death,153326.84,Ffion Cardew
+9000078,POL-779074,2026-11-08,death,22268.06,Cormac Dimmock
+9000079,POL-432745,2026-11-28,death,141032.38,Cormac Cardew
+9000080,POL-194397,2026-11-05,death,12827.10,Jago Bracegirdle
+9000081,POL-353321,2026-11-18,critical_illness,107037.19,
+9000082,POL-681962,2026-11-24,death,10288.43,Gethin Grimshaw
+9000083,POL-786100,2026-11-23,terminal_illness,75444.21,
+9000084,POL-636118,2026-11-19,critical_illness,8539.83,Struan Loxley
+9000085,POL-973513,2026-11-07,terminal_illness,11770.17,Ffion Jobling
+9000086,POL-429070,2026-11-29,critical_illness,34910.60,Rhona Haverfield
+9000087,POL-762008,2026-11-02,death,15167.19,Aled Dimmock
+9000088,POL-776400,2026-11-26,critical_illness,30486.31,Oisin Dimmock
+9000089,POL-833852,2026-11-05,death,32989.15,Oisin Cardew
+9000090,POL-317266,2026-11-16,critical_illness,46830.71,Delyth Aldous
+9000091,POL-005474,2026-11-06,critical_illness,93542.51,Tegan Jobling
+9000092,POL-589576,2026-11-05,income_loss,11719.56,
+9000093,POL-346911,2026-11-20,death,61327.86,Isla Haverfield
+9000094,POL-669464,2026-11-21,critical_illness,21681.49,Jago Aldous
+9000095,POL-691271,2026-11-21,critical_illness,58528.79,Cormac Bracegirdle
+9000096,POL-428118,2026-11-19,income_loss,18851.27,
+9000097,POL-823492,2026-11-11,critical_illness,37085.48,Euan Loxley
+9000098,POL-127714,2026-11-30,income_loss,16675.87,
+9000099,POL-148504,2026-11-14,critical_illness,32713.40,
+9000100,POL-811400,2026-11-05,income_loss,20180.53,
+9000101,POL-633726,2026-11-19,critical_illness,23466.50,
+9000102,POL-951987,2026-11-07,critical_illness,28841.69,
+9000103,POL-145501,2026-11-23,critical_illness,41041.59,
+9000104,POL-484185,2026-11-19,critical_illness,29973.06,Morven Bracegirdle
+9000105,POL-383817,2026-11-18,critical_illness,60169.13,
+9000106,POL-339806,2026-11-09,critical_illness,21998.96,Struan Grimshaw
+9000107,POL-659929,2026-11-19,critical_illness,38281.80,
+9000108,POL-558395,2026-11-19,critical_illness,18735.41,Aled Grimshaw
+9000109,POL-067875,2026-11-23,critical_illness,30850.59,Ffion Etheridge
+9000110,POL-985213,2026-11-30,critical_illness,61891.58,
+9000111,POL-039345,2026-11-04,income_loss,111240.61,Oisin Aldous
+9000112,POL-536506,2026-11-07,income_loss,19420.62,Kenna Cardew
+9000113,POL-763691,2026-11-03,death,11373.26,Tegan Fothergill
+9000114,POL-766627,2026-11-09,death,62772.84,Oisin Grimshaw
+9000115,POL-172708,2026-11-20,death,61795.62,
+9000116,POL-961509,2026-11-12,critical_illness,43263.25,Oisin Haverfield
+9000117,POL-180678,2026-11-01,critical_illness,14750.53,
+9000118,POL-072174,2026-11-11,critical_illness,170628.39,Euan Inglis
+9000119,POL-127776,2026-11-14,income_loss,97167.46,Gethin Haverfield
+9000120,POL-058153,2026-11-25,critical_illness,21454.29,Kenna Loxley
+9000121,POL-792505,2026-11-18,terminal_illness,8520.01,
+9000122,POL-069410,2026-11-23,death,13792.02,Briony Jobling
+9000123,POL-767729,2026-11-08,critical_illness,32714.83,Struan Loxley
+9000124,POL-251811,2026-11-04,critical_illness,72469.90,Aled Loxley
+9000125,POL-985213,2026-11-14,critical_illness,5833.65,Ffion Dimmock
+9000126,POL-528526,2026-11-16,critical_illness,469768.77,Delyth Grimshaw
+9000127,POL-116775,2026-11-27,death,10011.34,Morven Inglis
+9000128,POL-855745,2026-11-03,death,31838.61,Rhona Jobling
+9000129,POL-808626,2026-11-20,income_loss,56370.30,Ffion Cardew
+9000130,POL-914697,2026-11-25,income_loss,35662.36,Kenna Aldous
+9000131,POL-303341,2026-11-03,critical_illness,39241.20,Hollis Aldous
+9000132,POL-821636,2026-11-14,terminal_illness,20539.97,
+9000133,POL-694661,2026-11-14,critical_illness,18730.97,Cormac Loxley
+9000134,POL-923836,2026-11-01,income_loss,23596.02,Gethin Loxley
+9000135,POL-027299,2026-11-07,critical_illness,2836.29,Gethin Inglis
+9000136,POL-340016,2026-11-11,income_loss,49791.74,Aled Aldous
+9000137,POL-354051,2026-11-04,death,29429.54,Isla Dimmock
+9000138,POL-211220,2026-11-30,critical_illness,10366.70,Kenna Fothergill
+9000139,POL-361718,2026-11-09,income_loss,241873.53,Rhona Jobling
+9000140,POL-303341,2026-11-24,death,72543.69,Euan Bracegirdle
+9000141,POL-276696,2026-11-24,critical_illness,26234.64,
+9000142,POL-134773,2026-11-09,critical_illness,30797.43,Struan Grimshaw
+9000143,POL-027299,2026-11-15,critical_illness,33628.59,
+9000144,POL-753735,2026-11-10,income_loss,73627.26,Gethin Aldous
+9000145,POL-298042,2026-11-22,critical_illness,56133.70,
+9000146,POL-528526,2026-11-21,income_loss,75068.21,Euan Haverfield
+9000147,POL-618685,2026-11-14,income_loss,12802.29,
+9000148,POL-857140,2026-11-10,death,9126.34,Struan Loxley
+9000149,POL-708615,2026-11-13,income_loss,17800.49,Hollis Inglis
+9000150,POL-881625,2026-11-17,death,35791.50,Peran Aldous
+9000151,POL-960139,2026-11-02,critical_illness,7664.22,Struan Inglis
+9000152,POL-058153,2026-11-18,terminal_illness,9907.84,Euan Kitteridge
+9000153,POL-311945,2026-11-04,death,53631.69,Morven Aldous
+9000154,POL-792381,2026-11-08,income_loss,51231.17,
+9000155,POL-601089,2026-11-24,critical_illness,24983.25,Kenna Grimshaw
+9000156,POL-614438,2026-11-22,critical_illness,12238.85,
+9000157,POL-936623,2026-11-17,critical_illness,8487.99,Morven Grimshaw
+9000158,POL-981224,2026-11-21,critical_illness,95854.03,Hollis Inglis
+9000159,POL-932716,2026-11-24,death,62462.80,Cormac Etheridge
+9000160,POL-611320,2026-11-19,income_loss,22467.98,Cormac Dimmock
+9000161,POL-690586,2026-11-21,death,32344.02,Kenna Loxley
+9000162,POL-013250,2026-11-17,death,51259.92,Cormac Grimshaw
+9000163,POL-570339,2026-11-23,critical_illness,34301.16,Aled Dimmock
+9000164,POL-357868,2026-11-21,critical_illness,2866.36,Ffion Haverfield
+9000165,POL-397216,2026-11-15,critical_illness,48669.78,Gethin Kitteridge
+9000166,POL-528676,2026-11-02,critical_illness,29349.59,Jago Haverfield
+9000167,POL-683329,2026-11-03,critical_illness,5522.96,Euan Fothergill
+9000168,POL-116775,2026-11-13,death,171293.06,Jago Jobling
+9000169,POL-647531,2026-11-17,income_loss,36918.97,
+9000170,POL-692753,2026-11-16,death,33151.76,Lowri Haverfield
+9000171,POL-723522,2026-11-03,critical_illness,21542.25,Aled Etheridge
+9000172,POL-790139,2026-11-30,death,19768.64,Briony Bracegirdle
+9000173,POL-939694,2026-11-10,death,25883.06,Aled Etheridge
+9000174,POL-708615,2026-11-23,critical_illness,5093.64,Kenna Dimmock
+9000175,POL-654467,2026-11-12,income_loss,49456.24,Peran Etheridge
+9000176,POL-938514,2026-11-27,critical_illness,135282.71,Morven Etheridge
+9000177,POL-815298,2026-11-24,income_loss,156129.26,Euan Loxley
+9000178,POL-117012,2026-11-13,death,22104.50,Jago Fothergill
+9000179,POL-557859,2026-11-05,income_loss,13225.90,
+9000180,POL-420722,2026-11-26,income_loss,262525.16,Kenna Haverfield
+9000181,POL-039345,2026-11-05,income_loss,32500.39,Niamh Haverfield
+9000182,POL-252344,2026-11-16,critical_illness,9622.89,Peran Fothergill
+9000183,POL-984622,2026-11-25,terminal_illness,13665.00,
+9000184,POL-450171,2026-11-13,income_loss,5504.55,Tegan Aldous
+9000185,POL-823492,2026-11-10,income_loss,208277.17,Lowri Loxley
+9000186,POL-713793,2026-11-24,death,68564.25,Delyth Dimmock
+9000187,POL-228535,2026-11-29,death,74215.28,Lowri Haverfield
+9000188,POL-320115,2026-11-14,income_loss,10776.73,Ffion Dimmock
+9000189,POL-265475,2026-11-13,critical_illness,34068.11,Gethin Fothergill
+9000190,POL-748975,2026-11-19,critical_illness,7081.28,Isla Dimmock
+9000191,POL-124078,2026-11-10,income_loss,7223.76,Morven Haverfield
+9000192,POL-407135,2026-11-13,critical_illness,23970.41,Hollis Fothergill
+9000193,POL-697108,2026-11-10,critical_illness,17074.33,Briony Cardew
+9000194,POL-092128,2026-11-26,income_loss,71088.70,Struan Etheridge
+9000195,POL-957321,2026-11-28,income_loss,127297.00,Delyth Inglis
+9000196,POL-584825,2026-11-17,critical_illness,10977.22,Ffion Aldous
+9000197,POL-127776,2026-11-23,critical_illness,49399.09,Isla Jobling
+9000198,POL-429070,2026-11-24,death,94317.41,Gethin Aldous
+9000199,POL-266739,2026-11-27,death,21410.49,Niamh Aldous
+9000200,POL-741626,2026-11-14,critical_illness,11277.91,Hollis Grimshaw
+9000201,POL-277043,2026-11-06,death,14372.57,Euan Haverfield
+9000202,POL-818967,2026-11-10,death,14575.20,
+9000203,POL-450171,2026-11-10,critical_illness,2913.83,
+9000204,POL-320568,2026-11-03,critical_illness,19527.63,Lowri Kitteridge
+9000205,POL-544255,2026-11-05,critical_illness,10562.51,
+9000206,POL-059853,2026-11-11,critical_illness,51353.43,
+9000207,POL-814828,2026-11-23,death,8236.17,Lowri Aldous
+9000208,POL-825658,2026-11-15,critical_illness,74444.51,Peran Grimshaw
+9000209,POL-428054,2026-11-29,critical_illness,9901.84,Niamh Grimshaw
+9000210,POL-616800,2026-11-03,critical_illness,2925.57,Gethin Kitteridge
+9000211,POL-688787,2026-11-08,critical_illness,6567.57,
+9000212,POL-960139,2026-11-21,death,13309.40,Hollis Haverfield
+9000213,POL-436673,2026-11-18,critical_illness,11054.68,Isla Grimshaw
+9000214,POL-320115,2026-11-24,terminal_illness,193096.29,Peran Bracegirdle
+9000215,POL-764181,2026-11-17,death,48292.46,Briony Dimmock
+9000216,POL-212604,2026-11-17,critical_illness,14889.05,Peran Loxley
+9000217,POL-801505,2026-11-16,terminal_illness,23137.77,Hollis Haverfield
+9000218,POL-822486,2026-11-30,death,24979.25,Cormac Bracegirdle
+9000219,POL-277043,2026-11-04,income_loss,149129.61,Delyth Jobling
+9000220,POL-033403,2026-11-07,critical_illness,18893.84,Oisin Loxley
+9000221,POL-324934,2026-11-27,critical_illness,22002.85,Aled Dimmock
+9000222,POL-147300,2026-11-15,income_loss,33332.42,
+9000223,POL-990712,2026-11-18,critical_illness,50464.38,Tegan Aldous
+9000224,POL-912164,2026-11-11,income_loss,47535.34,Morven Dimmock
+9000225,POL-188715,2026-11-04,death,53053.06,Oisin Inglis
+9000226,POL-291136,2026-11-28,critical_illness,90907.77,Cormac Aldous
+9000227,POL-124078,2026-11-05,income_loss,1002183.84,Delyth Loxley
+9000228,POL-833852,2026-11-29,income_loss,10076.77,Cormac Cardew
+9000229,POL-819015,2026-11-27,critical_illness,3696.36,
+9000230,POL-205203,2026-11-30,death,37559.01,Niamh Aldous
+9000231,POL-111011,2026-11-16,income_loss,17154.24,
+9000232,POL-754451,2026-11-17,death,50777.63,Jago Dimmock
+9000233,POL-985213,2026-11-22,income_loss,20380.16,
+9000234,POL-242906,2026-11-10,critical_illness,11099.98,Niamh Inglis
+9000235,POL-908651,2026-11-20,death,41254.44,Briony Etheridge
+9000236,POL-905989,2026-11-27,income_loss,23749.13,
+9000237,POL-033403,2026-11-18,critical_illness,218433.76,Delyth Loxley
+9000238,POL-181853,2026-11-21,income_loss,143401.10,Morven Cardew
+9000239,POL-452934,2026-11-26,death,94048.08,
+9000240,POL-148504,2026-11-14,terminal_illness,50227.99,Niamh Aldous
+9000241,POL-923254,2026-11-30,critical_illness,6338.17,Kenna Aldous
+9000242,POL-982084,2026-11-22,critical_illness,8688.67,
+9000243,POL-294580,2026-11-26,income_loss,107991.69,Rhona Loxley
+9000244,POL-742692,2026-11-26,death,195722.34,
+9000245,POL-751513,2026-11-03,critical_illness,63286.81,Rhona Haverfield
+9000246,POL-988156,2026-11-10,income_loss,21976.63,Peran Jobling
+9000247,POL-496361,2026-11-29,terminal_illness,4425.69,Briony Kitteridge
+9000248,POL-017395,2026-11-04,death,17243.31,Ffion Grimshaw
+9000249,POL-691271,2026-11-27,critical_illness,36503.81,Delyth Kitteridge
+9000250,POL-613776,2026-11-29,death,21140.75,Briony Loxley

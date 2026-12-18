@@ -1,0 +1,96 @@
+# Data contract for a synthetic life insurer's policy data: customers, policies
+# and this month's claims. Corvane Life is made up; every value is synthetic.
+#
+# The usual data-contract fields (type, required, unique, min, max, allowed,
+# pattern, max_null_pct) say what valid data looks like. The others say how
+# to generate it: distributions, weights, formats, references between tables,
+# date ordering, the batch window, which defects to plant and how the schema
+# drifts in the next delivery.
+
+forge: 1
+name: corvane-life-policies
+owner: Policy data team (synthetic)
+seed: 2026
+
+defects:
+  rate: 0.01   # one planted defect per 100 rows, for each kind that fits a table
+
+tables:
+  customers:
+    rows: 600
+    columns:
+      customer_id: {type: integer, unique: true, required: true, start: 100001}
+      full_name: {type: string, required: true, semantic: person_name}
+      email: {type: string, unique: true, semantic: email, max_null_pct: 5}
+      phone: {type: string, semantic: phone, null_pct: 8, max_null_pct: 10}
+      date_of_birth: {type: date, required: true, min: 1941-01-01, max: 2006-12-31}
+      postcode: {type: string, required: true, semantic: postcode}
+      region:
+        type: string
+        required: true
+        allowed: [North, Midlands, London, South East, South West, Wales, Scotland]
+        weights: [18, 16, 15, 17, 12, 9, 13]
+      smoker: {type: boolean, required: true, true_pct: 14}
+
+  policies:
+    rows: 900
+    columns:
+      policy_id: {type: string, unique: true, required: true, format: "POL-######", pattern: 'POL-\d{6}'}
+      customer_id: {type: integer, required: true, references: customers.customer_id}
+      product:
+        type: string
+        required: true
+        allowed: [term_life, critical_illness, income_protection]
+        weights: [55, 30, 15]
+      start_date: {type: date, required: true, min: 2023-01-01, max: 2026-10-31}
+      sum_insured:
+        type: number
+        required: true
+        distribution: lognormal
+        median: 175000
+        sigma: 0.55
+        min: 10000
+        max: 2000000
+        decimals: 0
+      annual_premium:
+        type: number
+        required: true
+        distribution: normal
+        mean: 540
+        sd: 190
+        min: 60
+        max: 6000
+      status:
+        type: string
+        required: true
+        allowed: [active, lapsed, cancelled]
+        weights: [82, 12, 6]
+
+  claims:
+    rows: 400
+    batch: {column: reported_date, from: 2026-11-01, to: 2026-11-30}
+    columns:
+      claim_id: {type: integer, unique: true, required: true, start: 5000001}
+      policy_id: {type: string, required: true, references: policies.policy_id}
+      reported_date: {type: date, required: true, after: policies.start_date, within_days: [30, 1500]}
+      claim_type:
+        type: string
+        required: true
+        allowed: [death, terminal_illness, critical_illness, income_loss]
+        weights: [25, 5, 45, 25]
+      claim_amount:
+        type: number
+        required: true
+        distribution: lognormal
+        median: 42000
+        sigma: 0.9
+        min: 500
+        max: 1500000
+      handler: {type: string, semantic: person_name, null_pct: 20}
+
+# Next month's policies delivery, with the schema changes a pipeline should catch.
+drift:
+  policies:
+    rename: {annual_premium: premium_annual}
+    add: [broker_code]
+    retype: [sum_insured]
